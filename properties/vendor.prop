@@ -110,8 +110,7 @@ vendor.display.enable_allow_idle_fallback=1
 vendor.display.disable_idle_time_video=1
 vendor.display.disable_idle_time_hdr=1
 
-# Display (Phase Offsets)
-debug.sf.enable_advanced_sf_phase_offset=1
+# Display (Durations)
 debug.sf.use_phase_offsets_as_durations=1
 debug.sf.late.sf.duration=10500000
 debug.sf.late.app.duration=20500000
