@@ -14,6 +14,9 @@ genfscon sysfs /devices/platform/soc/soc:maxim_ds28e16/power_supply/batt_verify 
 # IIO
 genfscon sysfs /bus/iio/devices                                                 u:object_r:vendor_sysfs_battery_supply:s0
 
+# Power
+genfscon proc /sys/kernel/sched_boost                                           u:object_r:proc_sched:s0
+
 # Touchpanel
 genfscon sysfs /touchpanel                                                      u:object_r:sysfs_touchpanel:s0
 
